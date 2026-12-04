@@ -1,0 +1,19 @@
+# Kaggle verisi: yarışma kuralları gereği paylaşılmıyor
+train.csv
+test.csv
+sample_submission.csv
+data_description.txt
+
+# Üretilen tahmin dosyaları
+submission*.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+.vscode/
